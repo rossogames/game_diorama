@@ -12,6 +12,7 @@ using Rossogames.Inputs.Service;
 using Rossogames.Level.Service;
 using Rossogames.PopupFlow.Service;
 using Rossogames.Progression.Service;
+using Rossogames.Raycast.Service;
 using Rossogames.SceneFlow.Service;
 using Rossogames.Settings.Service;
 using UnityEngine;
@@ -85,11 +86,13 @@ namespace Rossogames.Boot.Components
 
         private void RegisterGameServices()
         {
+            var raycastService = new RaycastService();
             var cameraService = new CameraService(_cameraDataService);
             var gameplayService = new GameplayService(_gameplayDataService);
             var levelService = new LevelService(_levelDataService);
             var currencyService = new CurrencyService();
 
+            ServiceLocator.Register<IRaycastService>(raycastService);
             ServiceLocator.Register<ICameraService>(cameraService);
             ServiceLocator.Register<IGameplayService>(gameplayService);
             ServiceLocator.Register<ILevelService>(levelService);

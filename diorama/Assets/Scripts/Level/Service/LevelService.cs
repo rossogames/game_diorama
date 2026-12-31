@@ -13,6 +13,8 @@ namespace Rossogames.Level.Service
         private IEventService _eventService;
         private IPoolService _poolService;
 
+        private LevelHandlerGrid _levelHandlerGrid;
+
         public LevelDataService _dataService { get; private set; }
 
         public LevelService(LevelDataService dataService)
@@ -28,12 +30,16 @@ namespace Rossogames.Level.Service
         // -- LEVEL --
         public void LoadLevel(LevelRootsDataContext levelRoots)
         {
-            // TODO: Load level data here
+            _levelHandlerGrid = new LevelHandlerGrid(_dataService, levelRoots.Grid);
+            
+            _levelHandlerGrid.Initialize();
 
             _eventService.Raise(new LevelLoadedEvent(_dataService.LevelDataAsset));
         }
         public async Awaitable UnloadLevel()
         {
+            _levelHandlerGrid?.Dispose();
+
             _poolService.ForceReturnAll();
             await Awaitable.NextFrameAsync();
         }
@@ -42,7 +48,7 @@ namespace Rossogames.Level.Service
 #if UNITY_EDITOR
         public void OnDrawGizmos()
         {
-            // OPTIONAL: Draw level gizmos here
+            _levelHandlerGrid.OnDrawGizmos();
         }
 #endif
     }
