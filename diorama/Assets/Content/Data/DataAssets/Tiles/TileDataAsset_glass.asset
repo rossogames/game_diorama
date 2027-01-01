@@ -12,5 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5b3c2a8c74f62914597e359d200ff24f, type: 3}
   m_Name: TileDataAsset_glass
   m_EditorClassIdentifier: Game::RossoGames.Tiles.DataAssets.TileDataAsset
-  <AssetReference>k__BackingField: {fileID: 0}
-  <DataBehaviour>k__BackingField: {fileID: 0}
+  <AssetReference>k__BackingField: {fileID: 11400000, guid: 9d01b9210598bed4e80b96bd7affc8b8, type: 2}
+  <Icon>k__BackingField: {fileID: 7521519944611649949, guid: 6e9ddc32fe44738489a23680d06ca3e0, type: 3}
+  <DataBehaviour>k__BackingField: {fileID: 11400000, guid: 0416063522cc35a4a91775708583b3da, type: 2}

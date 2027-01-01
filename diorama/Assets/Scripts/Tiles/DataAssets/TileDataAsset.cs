@@ -8,6 +8,9 @@ namespace Rossogames.Tiles.DataAssets
     public class TileDataAsset : LevelObjectDataAsset
     {
         [field: SerializeField]
+        public Sprite Icon { get; private set; }
+
+        [field: SerializeField]
         public TileDataBehaviour DataBehaviour { get; private set; }
     }
 }

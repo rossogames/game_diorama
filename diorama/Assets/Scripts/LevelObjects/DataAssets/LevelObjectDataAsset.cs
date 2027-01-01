@@ -6,6 +6,6 @@ namespace Rossogames.LevelObjects.DataAssets
     public abstract class LevelObjectDataAsset : ScriptableObject
     {
         [field: SerializeField]
-        public IPooledGameobjectDataConfig AssetReference { get; private set; }
+        public PooledGameobjectDataConfig AssetReference { get; private set; }
     }
 }

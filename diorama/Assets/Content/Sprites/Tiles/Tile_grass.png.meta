@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 9fbf673c51a0c014c9ad086ad33a2076
+guid: 6e9ddc32fe44738489a23680d06ca3e0
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 2921948619355452231
-    second: Gemini_Generated_Image_9d46d3ca71d7cf1b_0
+      213: 7521519944611649949
+    second: Tile_grass_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -48,7 +48,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -102,13 +102,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Gemini_Generated_Image_9d46d3ca71d7cf1b_0
+      name: Tile_grass_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 512
-        height: 512
+        width: 256
+        height: 256
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +117,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 743ff94c9c8dc8820800000000000000
-      internalID: 2921948619355452231
+      spriteID: d99d795f98ec16860800000000000000
+      internalID: 7521519944611649949
       vertices: []
       indices: 
       edges: []
@@ -137,7 +137,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Gemini_Generated_Image_9d46d3ca71d7cf1b_0: 2921948619355452231
+      Tile_grass_0: 7521519944611649949
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
