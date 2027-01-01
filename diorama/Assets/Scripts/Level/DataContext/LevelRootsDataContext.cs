@@ -9,5 +9,8 @@ namespace Rossogames.Level.DataContext
     {
         [field: SerializeField, BoxGroup("World")]
         public Transform Grid { get; private set; }
+
+        [field: SerializeField, BoxGroup("World")]
+        public Transform Tiles { get; private set; }
     }
 }
