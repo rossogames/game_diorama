@@ -3,7 +3,7 @@ using Rossoforge.Services.Locator;
 using Rossogames.Level.Service;
 using UnityEngine;
 
-namespace RossoGames.LevelObjects.Components
+namespace Rossogames.LevelObjects.Components
 {
     [DisallowMultipleComponent]
     public class LevelObject : MonoBehaviour, ILevelObject

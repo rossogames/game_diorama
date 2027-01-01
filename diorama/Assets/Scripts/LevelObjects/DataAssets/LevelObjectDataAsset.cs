@@ -1,10 +1,11 @@
+using Rossoforge.Pool.DataConfig;
 using UnityEngine;
 
-namespace RossoGames.LevelObjects.DataAssets
+namespace Rossogames.LevelObjects.DataAssets
 {
     public abstract class LevelObjectDataAsset : ScriptableObject
     {
         [field: SerializeField]
-        public GameObject AssetReference { get; private set; }
+        public IPooledGameobjectDataConfig AssetReference { get; private set; }
     }
 }

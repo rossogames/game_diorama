@@ -1,9 +1,9 @@
 using Rossoforge.Events.Service;
 using Rossoforge.Services.Locator;
-using RossoGames.LevelObjects.Events;
+using Rossogames.LevelObjects.Events;
 using UnityEngine;
 
-namespace RossoGames.LevelObjects.Components
+namespace Rossogames.LevelObjects.Components
 {
     [RequireComponent(typeof(LevelObject))]
     public class Clickable : MonoBehaviour

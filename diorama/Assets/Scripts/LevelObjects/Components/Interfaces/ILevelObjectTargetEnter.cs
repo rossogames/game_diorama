@@ -1,4 +1,4 @@
-namespace RossoGames.LevelObjects.Components
+namespace Rossogames.LevelObjects.Components
 {
     public interface ILevelObjectTargetEnter : ILevelObject
     {

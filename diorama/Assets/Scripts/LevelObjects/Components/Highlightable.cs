@@ -1,7 +1,7 @@
-using RossoGames.LevelObjects.DataBehaviour;
+using Rossogames.LevelObjects.DataBehaviour;
 using UnityEngine;
 
-namespace RossoGames.LevelObjects.Components
+namespace Rossogames.LevelObjects.Components
 {
     public class Highlightable : MonoBehaviour
     {

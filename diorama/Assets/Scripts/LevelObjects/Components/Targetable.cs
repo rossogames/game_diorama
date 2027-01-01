@@ -1,11 +1,11 @@
 using Rossoforge.Events.Bus;
 using Rossoforge.Events.Service;
 using Rossoforge.Services.Locator;
-using RossoGames.LevelObjects.DataBehaviour;
-using RossoGames.LevelObjects.Events;
+using Rossogames.LevelObjects.DataBehaviour;
+using Rossogames.LevelObjects.Events;
 using UnityEngine;
 
-namespace RossoGames.LevelObjects.Components
+namespace Rossogames.LevelObjects.Components
 {
     [RequireComponent(typeof(LevelObject))]
     public class Targetable : MonoBehaviour,

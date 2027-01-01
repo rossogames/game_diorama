@@ -1,6 +1,6 @@
 using Rossoforge.Events.Bus;
 
-namespace RossoGames.LevelObjects.Events
+namespace Rossogames.LevelObjects.Events
 {
     public readonly struct LevelObjectUnselectedEvent : IEvent
     {

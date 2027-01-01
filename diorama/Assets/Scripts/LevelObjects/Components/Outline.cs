@@ -1,10 +1,10 @@
-﻿using RossoGames.LevelObjects.DataBehaviour;
+﻿using Rossogames.LevelObjects.DataBehaviour;
 using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-namespace RossoGames.LevelObjects.Components
+namespace Rossogames.LevelObjects.Components
 {
 
     [DisallowMultipleComponent]

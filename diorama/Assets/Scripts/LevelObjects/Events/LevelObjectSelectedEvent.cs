@@ -1,7 +1,7 @@
 using Rossoforge.Events.Bus;
-using RossoGames.LevelObjects.Components;
+using Rossogames.LevelObjects.Components;
 
-namespace RossoGames.LevelObjects.Events
+namespace Rossogames.LevelObjects.Events
 {
     public readonly struct LevelObjectSelectedEvent : IEvent
     {
