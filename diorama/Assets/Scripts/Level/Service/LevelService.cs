@@ -31,7 +31,7 @@ namespace Rossogames.Level.Service
         public void LoadLevel(LevelRootsDataContext levelRoots)
         {
             _levelHandlerGrid = new LevelHandlerGrid(_dataService, levelRoots.Grid);
-            
+
             _levelHandlerGrid.Initialize();
 
             _eventService.Raise(new LevelLoadedEvent(_dataService.LevelDataAsset));

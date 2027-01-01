@@ -1,6 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using System.IO;
+﻿using System.IO;
 #if UNITY_EDITOR
 using UnityEditor;
 #endif
@@ -61,7 +59,7 @@ public class TextureConverter : EditorWindow
         var glowWasReadable = glow == null ? false : ChangeReadability(glow, true);
 
         var result = new Texture2D(highlights.width, highlights.height, TextureFormat.ARGB32, true);
-        
+
         for (var x = 0; x < highlights.width; x++)
         {
             for (var y = 0; y < highlights.height; y++)
