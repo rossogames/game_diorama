@@ -12,8 +12,6 @@ namespace Rossogames.Raycast.Service
         private ICameraService _cameraService;
         private IInputsService _inputsService;
 
-        private Vector2 _lastScreenPosition;
-
         public void Initialize()
         {
             _cameraService = ServiceLocator.Get<ICameraService>();
@@ -27,7 +25,7 @@ namespace Rossogames.Raycast.Service
             if (_cameraService.Camera == null)
                 return false;
 
-            Ray ray = _cameraService.Camera.ScreenPointToRay(_lastScreenPosition);
+            Ray ray = _cameraService.Camera.ScreenPointToRay(_inputsService.PointerPosition);
             return Physics.Raycast(ray, out hit, 100f, layerMask);
         }
         public bool IsPointerOverUIElement()

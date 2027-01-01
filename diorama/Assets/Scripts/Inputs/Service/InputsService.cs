@@ -25,6 +25,8 @@ namespace Rossogames.Inputs.Service
 
         private InputActionsControls _controls;
 
+        public Vector2 PointerPosition => _lastCursorPosition;
+
         public void Initialize()
         {
             _eventService = ServiceLocator.Get<IEventService>();
